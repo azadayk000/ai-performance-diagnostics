@@ -21,4 +21,6 @@ node scripts/diagnostics.cjs score 123 quick examples/synthetic-response.json
 
 Aynı sorular üzerinde yanıtları kıyaslarken test kodunu ve profili sabit tut. Sonuç, o testteki doğru tam sayı cevaplarını sayar. Soru zorluğu ve gerçek işlerdeki performansla ilişkisi henüz kalibre edilmedi.
 
+[İlk Türkçe ve İngilizce referans vaka](examples/quick-123.md) beş sorunun çözümünü gösterir. İçinde üç oyunculu bir oyun ağacı örneği de vardır. Elle doğrulanan cevap anahtarı yerel araçta **10/10** verir.
+
 Yerel testleri çalıştırmak için `node --test` kullan.

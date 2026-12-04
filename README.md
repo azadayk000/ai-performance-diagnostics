@@ -17,6 +17,8 @@ The first command prints the questions. The second scores a synthetic response a
 
 To evaluate a reply from Claude, paste the prompt into a new chat manually. Save the JSON reply as `response.json` and run the score command with that file. Keep the seed and profile identical when comparing replies on the same questions.
 
+The [first Turkish–English reference case](examples/quick-123.md) gives both prompt paths and a worked answer key for five tasks, including a three-player game tree. Its reference response scores **10/10** locally.
+
 | Profile | Tasks | Scored answers |
 | --- | ---: | ---: |
 | `quick` | 5 | 10 |
