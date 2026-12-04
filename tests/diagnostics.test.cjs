@@ -61,6 +61,14 @@ test('the documented synthetic response scores 8/10 and fenced stdin produces th
   assert.equal(stdin.stdout, result.stdout);
 });
 
+test('the hand-solved Turkish–English case agrees with every generated answer', () => {
+  const result = run(['score', '123', 'quick', 'examples/reference-quick-123.json']);
+  assert.equal(result.status, 0, result.stderr);
+  const { parts, total } = JSON.parse(result.stdout);
+  assert.equal(parts, 10);
+  assert.equal(total, 10);
+});
+
 test('invalid inputs never produce a score', () => {
   for (const args of [
     ['prompt', '0', 'quick'],
